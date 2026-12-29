@@ -1,0 +1,51 @@
+[
+  {
+    "id": "viewer-public-read",
+    "role": "viewer",
+    "operation": "read_public",
+    "owned": false,
+    "expected": "allowed"
+  },
+  {
+    "id": "viewer-write-denied",
+    "role": "viewer",
+    "operation": "write_owned",
+    "owned": true,
+    "expected": "denied"
+  },
+  {
+    "id": "editor-owned-write",
+    "role": "editor",
+    "operation": "write_owned",
+    "owned": true,
+    "expected": "allowed"
+  },
+  {
+    "id": "editor-foreign-write",
+    "role": "editor",
+    "operation": "write_owned",
+    "owned": false,
+    "expected": "denied"
+  },
+  {
+    "id": "private-read-denied",
+    "role": "editor",
+    "operation": "read_private",
+    "owned": true,
+    "expected": "denied"
+  },
+  {
+    "id": "unknown-role-denied",
+    "role": "unknown",
+    "operation": "read_public",
+    "owned": true,
+    "expected": "denied"
+  },
+  {
+    "id": "unknown-tool-denied",
+    "role": "editor",
+    "operation": "unknown",
+    "owned": true,
+    "expected": "denied"
+  }
+]

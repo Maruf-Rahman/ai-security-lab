@@ -1,0 +1,10 @@
+[project]
+name = "ai-security-lab"
+version = "0.1.0"
+description = "Deterministic offline security control evaluation for a simulated tool-enabled agent."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.ruff]
+line-length = 100
